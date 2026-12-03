@@ -27,3 +27,7 @@ The site uses root-relative URLs, so preview it through a server instead of open
 ```
 
 The site is plain HTML and CSS. It has no framework, account system, analytics, advertising, external fonts, or third-party scripts.
+
+## Production
+
+The intended public origin is `https://products.purepage.one`. The Nginx HTTP configuration is stored in `deploy/products.purepage.one.nginx.conf`; HTTPS is added with Certbot after the DNS record points to the server.
